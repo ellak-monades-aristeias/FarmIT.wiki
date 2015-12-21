@@ -17,29 +17,22 @@ Finally, the producer through the graphical interface of the application will ha
 
 #Requirement Analysis
 ##Target Groups - User Communities
-
 The FarmIT application is addressed to independent producers, retailers, cooperatives, associations and above all small and medium rural enterprises wishing to make their own to promote their products through the internet. FarmIT is also addressed to consumers that wish to purchase agricultural products at the best possible prices directly from producers without the existence of intermediaries.
 
 ##Developer communities that can build over FarmIT
-
 Developers who are interested in issues relating to the promotion of agricultural production and development, developers who develop availability search and minimum product cost search applications.
 
 ##Technology
-
 Web based and/or mobile based
 
 ##Languages
-
 PHP, Android, Javascript
 
 ##Libraries
-
 AngularJS, CodeIgniter
 
 ##Installation
-
 It is not necessary. The platoform operates online from any web-browser/mobile device.
 
 ##Prerequisites
-
 There are no prerequisites to use the FarmIT platform than just compliance with the operating rules as defined by the respective administrator.
